@@ -1,0 +1,70 @@
+
+body {
+  margin: 0;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #ecadaf, #6d6562, #d3d7de, #586971);
+  font-family: "Poppins", sans-serif;
+}
+
+.calculator-container {
+  background: white;
+  border-radius: 20px;
+  padding: 40px;
+  width: 300px;
+  box-shadow:   -40px -20px 20px black;
+  text-align: center;
+}
+
+.calculator-container h2 {
+  margin-bottom: 25px;
+  color: #000;
+  font-weight: 600;
+}
+
+.form-group {
+  margin-bottom: 15px;
+}
+
+input[type="number"], select {
+  width: 100%;
+  padding: 12px;
+  border-radius: 10px;
+  border: 1.8px solid #0093e9;
+  font-size: 15px;
+  text-align: center;
+  outline: none;
+  transition: 0.3s;
+}
+
+input:focus, select:focus {
+  border-color: #007acc;
+  box-shadow: 0 0 5px rgba(0,147,233,0.5);
+}
+
+button {
+  width: 100%;
+  padding: 12px;
+  border: none;
+  border-radius: 10px;
+  background:linear-gradient(135deg, #ecadaf, #6d6562, #d3d7de, #586971);
+  color: white;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  transform: scale(1.05);
+  box-shadow:   -40px -20px 20px black;
+}
+
+#result {
+  margin-top: 15px;
+  color: #333;
+  font-size: 18px;
+  font-weight: 500;
+}
